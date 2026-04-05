@@ -1,8 +1,8 @@
-package com.consoleapp;
+package com.consoleapps;
 
 import java.util.Scanner;
 
-public class ConsoleAppATM {
+public class ATM {
 	String accHolderName;
  double balance;
 	long accNumber;
@@ -14,7 +14,7 @@ public class ConsoleAppATM {
 	
 	
 
-	public ConsoleAppATM(String accHolderName, double balance, long accNumber, int pin, long mobileNumber,
+	public ATM(String accHolderName, double balance, long accNumber, int pin, long mobileNumber,
 			String bankName, String emailId) {
 		super();
 		this.accHolderName = accHolderName;
@@ -31,17 +31,17 @@ public class ConsoleAppATM {
 	public static void main(String[] args) {
 	    Scanner sc = new Scanner(System.in);
 
-	    ConsoleAppATM a = new ConsoleAppATM("Aditya", 6000, 1234567890L, 1234, 8520080054L,
+	    ATM a = new ATM("Aditya", 6000, 1234567890L, 1234, 8520080054L,
 	            "Punjab National Bank", "abc@gmail.com");
-	    ConsoleAppATM a1 = new ConsoleAppATM("Praneeth", 5000, 937353278320L, 3987, 8437389303983L,
+	    ATM a1 = new ATM("Praneeth", 5000, 937353278320L, 3987, 8437389303983L,
 	            "SBI", "def@gmail.com");
-	    ConsoleAppATM a2 = new ConsoleAppATM("Durga", 4000, 110102928387L, 9999, 81818181818L,
+	    ATM a2 = new ATM("Durga", 4000, 110102928387L, 9999, 81818181818L,
 	            "HDFC", "ghi@gmail.com");
-	    ConsoleAppATM a3 = new ConsoleAppATM("Shiva", 3000, 11001100110L, 1144, 412345678L,
+	    ATM a3 = new ATM("Shiva", 3000, 11001100110L, 1144, 412345678L,
 	            "ICICI", "jkl@gmail.com");
-	    ConsoleAppATM a4 = new ConsoleAppATM("Srikanth", 4500, 220022002200L, 2222,333000333000L,
+	    ATM a4 = new ATM("Srikanth", 4500, 220022002200L, 2222,333000333000L,
 	            "ABCD", "mno@gmail.com");
-	    ConsoleAppATM [] arr = {a,a1,a2,a3,a4};
+	    ATM [] arr = {a,a1,a2,a3,a4};
 	    System.out.println("Welcome to Punjab National Bank");
 	    System.out.println("Select account");
 for(int i =0;i<arr.length;i++) {
@@ -57,7 +57,7 @@ if (accChoice < 1 || accChoice > arr.length) {
     return;
 }
 
-ConsoleAppATM currentAcc = arr[accChoice - 1]; // Selected account
+ATM currentAcc = arr[accChoice - 1]; // Selected account
 
 // PIN validation
 int attempts = 3;
